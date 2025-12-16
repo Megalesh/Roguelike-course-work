@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: ShadowStalkerInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: 1734465315433559039, guid: 4f401cde19e83ca43bca4215d940217a,
+    type: 3}
+  baseHero: {fileID: 2543115414540001206, guid: 4f401cde19e83ca43bca4215d940217a,
+    type: 3}
+  basePrefabPath: Prefabs/Heroes/Shadow stalker
+  allPossibleSkills:
+  - {fileID: 11400000, guid: e5da9b62b58803b4c8101ea9c3bdd8b3, type: 2}
+  - {fileID: 11400000, guid: 5f1f1b54abbe4784fa837d765e6faa28, type: 2}
+  - {fileID: 11400000, guid: eb66e137a3632a7418f8507a10b1f35b, type: 2}
+  - {fileID: 11400000, guid: b93dc16122c3f0f4b82e93492bcec6c6, type: 2}
+  - {fileID: 11400000, guid: 6436fe66d1a60564dbccd220ba81b16e, type: 2}
+  - {fileID: 11400000, guid: 2befe6f7737e27647bada3278d60458c, type: 2}
+  - {fileID: 11400000, guid: 38fa4f720fcb65e4fa94449ad423d22d, type: 2}
+  - {fileID: 11400000, guid: a69f6e0f10aee2440be3d89b5e4c97f6, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: a0be3faee4357cc458e78d1fc11bf010, type: 2}

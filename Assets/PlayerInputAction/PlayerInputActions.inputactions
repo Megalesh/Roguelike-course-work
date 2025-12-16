@@ -1,0 +1,56 @@
+{
+    "name": "Player_1InputActions",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "f6d23770-9ac9-4f99-a5f3-fc8a571c7425",
+            "actions": [
+                {
+                    "name": "Move",
+                    "type": "Value",
+                    "id": "0295e3ef-0c44-4752-b845-b7f6fff88a4a",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "WASD",
+                    "id": "baf105d0-b6b7-40e8-b4ad-ed6c84d7acfa",
+                    "path": "2DVector",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "left",
+                    "id": "79f049cb-ad32-4c98-8958-b7e2ab6e9b60",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "right",
+                    "id": "decda6cc-683d-4bb1-b5b8-3c1e94825f29",
+                    "path": "<Keyboard>/d",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

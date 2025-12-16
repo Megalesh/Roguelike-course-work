@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: FireWarriorInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: 3329295391716882803, guid: 99231d3627cab9444a57aa2bf74d733b,
+    type: 3}
+  baseHero: {fileID: 3604063561338402760, guid: 99231d3627cab9444a57aa2bf74d733b,
+    type: 3}
+  basePrefabPath: Prefabs/Heroes/Fire Knight
+  allPossibleSkills:
+  - {fileID: 11400000, guid: 133acff46c92c22458e0a4cf0d21ddef, type: 2}
+  - {fileID: 11400000, guid: d539b5226745da84bac884258a293a83, type: 2}
+  - {fileID: 11400000, guid: c93fe4d70ffd5f74088ccabf9b078586, type: 2}
+  - {fileID: 11400000, guid: 4f38a4a72ed912a409cde38bd41667b5, type: 2}
+  - {fileID: 11400000, guid: 8cc8075efac463c4c8634ed6542f76f3, type: 2}
+  - {fileID: 11400000, guid: 5d500d26c9decff42ae010da39db889f, type: 2}
+  - {fileID: 11400000, guid: 0fee7960d698cbb409e1dff1b88d6489, type: 2}
+  - {fileID: 11400000, guid: dd68f5789ade22342947e093456956c4, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: 521fa7396b61d204a9cea7900ecab8b1, type: 2}

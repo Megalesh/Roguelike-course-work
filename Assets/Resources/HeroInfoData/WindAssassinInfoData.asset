@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: WindAssassinInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: -5706890637661901675, guid: af2fa24e7e98d554ca89756b957be1cb,
+    type: 3}
+  baseHero: {fileID: 3604063561338402760, guid: af2fa24e7e98d554ca89756b957be1cb,
+    type: 3}
+  basePrefabPath: Prefabs/Heroes/Wind Assassin
+  allPossibleSkills:
+  - {fileID: 11400000, guid: 1972a90523b80d24dbf15847d8413a84, type: 2}
+  - {fileID: 11400000, guid: d3c989de54394a84482598287621fbe2, type: 2}
+  - {fileID: 11400000, guid: 1263aa7e052b5d9429794fc7b613cbac, type: 2}
+  - {fileID: 11400000, guid: 7b4379b7eab884e43b800292e6867eb4, type: 2}
+  - {fileID: 11400000, guid: 4ebcbab2b7ce3b947bc50a4878ab7a6a, type: 2}
+  - {fileID: 11400000, guid: 510d6a0e4c1ccac4a838c57201691cfe, type: 2}
+  - {fileID: 11400000, guid: a1cd44bf94e87534cb4e7201f92929d3, type: 2}
+  - {fileID: 11400000, guid: fb7cfa6150e88b249b749cd7ce7b7656, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: 5db5b8787c26dbc4eb4790d071276ee8, type: 2}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: GroundMonkInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: 8654521707888578455, guid: 5a5206910c0e1964b843f906cc78a381,
+    type: 3}
+  baseHero: {fileID: 3604063561338402760, guid: 5a5206910c0e1964b843f906cc78a381,
+    type: 3}
+  basePrefabPath: Prefabs/Heroes/Ground monk
+  allPossibleSkills:
+  - {fileID: 11400000, guid: 1308cba9b437fb24b8c4b6ff4438bd8e, type: 2}
+  - {fileID: 11400000, guid: 062a09d16e86e4f4b9b363d22508a153, type: 2}
+  - {fileID: 11400000, guid: cf72cf6a384ffbb4bb17c8967c79de0f, type: 2}
+  - {fileID: 11400000, guid: c1595c5368e44164288008a8e9caa52d, type: 2}
+  - {fileID: 11400000, guid: 4478a77f4e7c9e745bdebe9231e90e22, type: 2}
+  - {fileID: 11400000, guid: 3b66d838339af764b9591ea916fe026d, type: 2}
+  - {fileID: 11400000, guid: 784bdc3ef75da30488e01d79218410ed, type: 2}
+  - {fileID: 11400000, guid: 4ececf81608ec554cbcf3f6060f05c8f, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: 0db419a4c1fe8514cb154ed16288c3b9, type: 2}

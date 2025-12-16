@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: MetalBladekeeperInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: 6253163669327120825, guid: 51bb1d6b328c3c04ba6ccfeb2e05bde0,
+    type: 3}
+  baseHero: {fileID: 3604063561338402760, guid: 51bb1d6b328c3c04ba6ccfeb2e05bde0,
+    type: 3}
+  basePrefabPath: Prefabs/Heroes/Metal bladekeeper
+  allPossibleSkills:
+  - {fileID: 11400000, guid: 18f062443b4bb7d418d32926cc5cb924, type: 2}
+  - {fileID: 11400000, guid: f2fc1589f2b11cb44a666ecc7cac6171, type: 2}
+  - {fileID: 11400000, guid: c5f7648e2e0c69a4b813525806db23b2, type: 2}
+  - {fileID: 11400000, guid: 7d1a64e21a1395345acc169eb55b6157, type: 2}
+  - {fileID: 11400000, guid: 24aeadc5a3cf28a40b39d7a55b26e9d4, type: 2}
+  - {fileID: 11400000, guid: c5557671b3e003c408c6d7d3a254fad9, type: 2}
+  - {fileID: 11400000, guid: f86f170190d1a6142b7d45b93b54e5c6, type: 2}
+  - {fileID: 11400000, guid: 538fe5a16fc789243b7d29e71c0c8e39, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: b07d96066daf31b4fb17907a29f4b67a, type: 2}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: WaterPriestessInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: 4588141714075726144, guid: 47da84cd63c7b844d89fcd8541ce999d,
+    type: 3}
+  baseHero: {fileID: 7933471624610019684, guid: 47da84cd63c7b844d89fcd8541ce999d,
+    type: 3}
+  basePrefabPath: Prefabs/Heroes/Water Priestess
+  allPossibleSkills:
+  - {fileID: 11400000, guid: d7ab895bd9cb6da408fdc399d1ee92e5, type: 2}
+  - {fileID: 11400000, guid: e179871c5046a224194fb33127468cdb, type: 2}
+  - {fileID: 11400000, guid: 601c2444fd3a8b34db1c8e2239c77580, type: 2}
+  - {fileID: 11400000, guid: 21f7a61760fa6434988de7e29932fcc4, type: 2}
+  - {fileID: 11400000, guid: 14718023f2648204a87a9863d2c18ef0, type: 2}
+  - {fileID: 11400000, guid: 539d3b75497ddff4bbc4077c7fc8d052, type: 2}
+  - {fileID: 11400000, guid: 54c5db01eb7b06041bad1bc4dc7ff2f6, type: 2}
+  - {fileID: 11400000, guid: 7366132f92307734fb46dc02129835c7, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: 4b54edbb37f6dec46b63a64339769e21, type: 2}

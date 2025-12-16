@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20620082e29d9cc498581c3fd1f78068, type: 3}
+  m_Name: LightningRoninNameData
+  m_EditorClassIdentifier: 
+  names:
+  - Reijin
+  - Iktsuro
+  - Djundo
+  - Ramaru
+  - Kageki
+  - Hikari
+  - Tensai
+  - Rujin
+  - Vairu
+  - Raidzo
+  - Raiden
+  - Kazuo
+  - Takuma
+  - Josiro
+  - Soraki
+  - Raitiro
+  - Kageo
+  - Izumo
+  - Kamenaga
+  - Ikazuri

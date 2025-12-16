@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fef1a40be5843c438bf3ecf2b676e35, type: 3}
+  m_Name: HeroPool
+  m_EditorClassIdentifier: 
+  availableHeroes:
+  - {fileID: 5946953746761617373, guid: 114bc60d6b1563c49bf96135ddd110c1, type: 3}
+  - {fileID: 3329295391716882803, guid: 99231d3627cab9444a57aa2bf74d733b, type: 3}
+  - {fileID: 8654521707888578455, guid: 5a5206910c0e1964b843f906cc78a381, type: 3}
+  - {fileID: 7719478070255611483, guid: 50ae0a76d3167ab4181ef62102bdc2bd, type: 3}
+  - {fileID: 968546171789590256, guid: e512bd9a1a1e0504d8e06f1717d45fc7, type: 3}
+  - {fileID: 7087885637642038926, guid: 070d16cfbd0b0f549b5578210bf22300, type: 3}
+  - {fileID: 6253163669327120825, guid: 51bb1d6b328c3c04ba6ccfeb2e05bde0, type: 3}
+  - {fileID: 1734465315433559039, guid: 4f401cde19e83ca43bca4215d940217a, type: 3}
+  - {fileID: 4588141714075726144, guid: 47da84cd63c7b844d89fcd8541ce999d, type: 3}
+  - {fileID: -5706890637661901675, guid: af2fa24e7e98d554ca89756b957be1cb, type: 3}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: LightningRoninInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: 7087885637642038926, guid: 070d16cfbd0b0f549b5578210bf22300,
+    type: 3}
+  baseHero: {fileID: 937098693646793721, guid: 070d16cfbd0b0f549b5578210bf22300, type: 3}
+  basePrefabPath: Prefabs/Heroes/Lightning ronin
+  allPossibleSkills:
+  - {fileID: 11400000, guid: 04deb26d123d5f248aecbbaa3e9d3249, type: 2}
+  - {fileID: 11400000, guid: 2eb7bf76b92f91d44a8dde2af187f3d1, type: 2}
+  - {fileID: 11400000, guid: 7d7ed0df9acd0104ca4d12580507c0b8, type: 2}
+  - {fileID: 11400000, guid: d22a2b53e438f884b9023258aa9af22b, type: 2}
+  - {fileID: 11400000, guid: 8db641a8a8dba1944961e63c3fb71e71, type: 2}
+  - {fileID: 11400000, guid: 8cea9909d522df54bb19b57412a924c0, type: 2}
+  - {fileID: 11400000, guid: 4c02002965a11eb42b9af6be4f982eda, type: 2}
+  - {fileID: 11400000, guid: 5d2891e5194adfc49abec5ae8220804e, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: 97e131e579b78e745af9fd8debd67933, type: 2}

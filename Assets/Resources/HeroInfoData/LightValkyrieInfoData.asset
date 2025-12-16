@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cda4396c7e0f6f141b3e718ddd10e15e, type: 3}
+  m_Name: LightValkyrieInfoData
+  m_EditorClassIdentifier: 
+  baseActor: {fileID: 968546171789590256, guid: e512bd9a1a1e0504d8e06f1717d45fc7,
+    type: 3}
+  baseHero: {fileID: 3604063561338402760, guid: e512bd9a1a1e0504d8e06f1717d45fc7,
+    type: 3}
+  basePrefabPath: Prefabs/Heroes/Light valkyrie
+  allPossibleSkills:
+  - {fileID: 11400000, guid: 4ef9ce52a7e890c4f8a4fadd5f81ea52, type: 2}
+  - {fileID: 11400000, guid: 69de4c656ada48d4d862f4708e560ef8, type: 2}
+  - {fileID: 11400000, guid: 635bc34bbadbcdc47b12821d1fde3bf2, type: 2}
+  - {fileID: 11400000, guid: 7289cfa7480e5d341b8f652c546ec8c6, type: 2}
+  - {fileID: 11400000, guid: e09d4045ff544104f9b5aaf19b8cc66e, type: 2}
+  - {fileID: 11400000, guid: 8313f673395242e4ea3dfe1c0a002447, type: 2}
+  - {fileID: 11400000, guid: 4a31dccb3ae7389448f0275db3183509, type: 2}
+  - {fileID: 11400000, guid: 88031e358eddca14eae6370746054f6b, type: 2}
+  baseMaxHP: 100
+  nameData: {fileID: 11400000, guid: d9b2de332947bdf418aa5cfce8f82530, type: 2}
